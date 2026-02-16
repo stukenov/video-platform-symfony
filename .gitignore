@@ -1,0 +1,50 @@
+# Symfony
+/vendor/
+/var/
+/public/bundles/
+/.env.local
+/.env.local.php
+/.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Composer
+composer.phar
+composer.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.devdbrc
+
+# Logs
+/var/log/
+*.log
+
+# Cache
+/var/cache/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Build
+/build/

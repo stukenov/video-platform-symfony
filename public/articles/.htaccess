@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# Если запрошенный файл или директория существует, отдать его напрямую
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Если URL вида /articles/123, отправить на view.php?id=123
+RewriteRule ^([0-9]+)$ view.php?id=$1 [L]
+
+# Все остальные запросы в этой подпапке отправлять в index.php
+RewriteRule ^ index.php [L]
